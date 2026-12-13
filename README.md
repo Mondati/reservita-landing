@@ -15,4 +15,4 @@ Es el de Tally `kbYrK1` (https://tally.so/r/kbYrK1), embebido en la sección «S
 
 ## Si cambia el dominio
 
-Las etiquetas Open Graph usan `https://reservita-landing.netlify.app`. WhatsApp e Instagram exigen URLs absolutas, así que hay que reemplazar ese dominio en el `<head>` de `index.html`.
+Las etiquetas Open Graph usan `https://reservita-landing.vercel.app`. WhatsApp e Instagram exigen URLs absolutas, así que hay que reemplazar ese dominio en el `<head>` de `index.html`.
