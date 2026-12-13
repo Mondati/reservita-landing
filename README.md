@@ -6,12 +6,12 @@ Lista de interesados para el piloto gratis. Es un sitio estático, sin paso de b
 
 - `index.html`: la página (contenido, estilos y metadatos).
 - `_runtime/`: lo que dibuja la página en el navegador (export de la herramienta de diseño). No editar.
-- `assets/`: capturas del panel en WebP, favicons y la imagen para compartir (`og.jpg`, 1200×630).
+- `assets/`: favicons y la imagen para compartir (`og.jpg`, 1200×630).
 - `netlify.toml`: publica la raíz del repo, sin comando de build.
 
-## Poner el formulario de Tally
+## Formulario de inscripción
 
-En `index.html`, buscá `MARCADOR TALLY`. Reemplazá el `<div>` punteado que está debajo del comentario por el `<iframe>` que trae el comentario, cambiando `XXXXXX` por el ID del formulario (lo que va después de `tally.so/r/`).
+Es el de Tally `kbYrK1` (https://tally.so/r/kbYrK1), embebido en la sección «Sumate al piloto». Las preguntas y las respuestas se manejan desde Tally.
 
 ## Si cambia el dominio
 
