@@ -1,0 +1,13 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+# Herramientas
+.netlify/
+.vscode/
+node_modules/
+*.log
+.env
+.env.*
+# Metadatos del editor de diseño (no son parte del sitio)
+canvas.json
