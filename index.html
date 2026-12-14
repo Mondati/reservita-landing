@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>reservita · Turnos online con seña para tu negocio</title>
-<meta name="description" content="Tus clientes reservan desde un enlace, sin crear cuenta. Pedí seña, sabé quién confirmó y recuperá horarios. Piloto gratis para negocios de toda Argentina.">
+<title>Sistema de turnos online con seña | reservita</title>
+<meta name="description" content="Turnero online para centros de estética, depilación, uñas y masajes. Tus clientes reservan sin cuenta y pagan la seña con Mercado Pago. Piloto gratis.">
 <meta name="theme-color" content="#111315">
 <link rel="icon" href="./assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
@@ -15,14 +15,119 @@
 <meta property="og:locale" content="es_AR">
 <meta property="og:site_name" content="reservita">
 <meta property="og:url" content="https://reservita-landing.vercel.app/">
-<meta property="og:title" content="reservita · Turnos online con seña para tu negocio">
-<meta property="og:description" content="Tus clientes reservan desde un enlace, sin crear cuenta. Pedí seña, sabé quién confirmó y recuperá horarios. Piloto gratis para negocios de toda Argentina.">
+<meta property="og:title" content="Sistema de turnos online con seña | reservita">
+<meta property="og:description" content="Turnero online para centros de estética, depilación, uñas y masajes. Tus clientes reservan sin cuenta y pagan la seña con Mercado Pago. Piloto gratis.">
 <meta property="og:image" content="https://reservita-landing.vercel.app/assets/og.jpg?v=3">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="reservita: menos clientes que faltan, menos horarios vacíos. Piloto gratis para los primeros 10 negocios de Argentina.">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://reservita-landing.vercel.app/#organizacion",
+      "name": "reservita",
+      "url": "https://reservita-landing.vercel.app/",
+      "logo": "https://reservita-landing.vercel.app/assets/apple-touch-icon.png",
+      "areaServed": "Argentina"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://reservita-landing.vercel.app/#sitio",
+      "name": "reservita",
+      "url": "https://reservita-landing.vercel.app/",
+      "inLanguage": "es-AR"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://reservita-landing.vercel.app/#app",
+      "name": "reservita",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "es-AR",
+      "description": "Turnero online para centros de estética, depilación, uñas y masajes. Tus clientes reservan sin cuenta y pagan la seña con Mercado Pago. Piloto gratis.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ARS",
+        "description": "Gratis durante el piloto"
+      },
+      "publisher": {
+        "@id": "https://reservita-landing.vercel.app/#organizacion"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://reservita-landing.vercel.app/#preguntas",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Mis clientes tienen que registrarse?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Reservan con nombre, apellido y teléfono, y gestionan el turno desde un enlace personal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa con la seña si no vienen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Si no van o cancelan fuera de plazo, la seña es tuya. Pueden reprogramar una vez y la conservan. Si cancelás vos, o liberás un turno que no reconfirmaron, se les devuelve."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es obligatorio pedir seña?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La activás solo en los servicios que quieras, conectando tu cuenta de Mercado Pago."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Quién paga la comisión de Mercado Pago?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El negocio. La plata de las señas entra directo en tu cuenta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Les llegan mensajes automáticos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Todavía no. Desde el panel les mandás el recordatorio por WhatsApp con un toque. Los recordatorios automáticos están en camino."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es gratis durante el piloto. Antes de cobrar, te avisamos el precio con tiempo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo empiezo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Escribinos por WhatsApp y te dejamos el turnero andando con tus servicios."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- Vercel Web Analytics: fuera de Vercel el script da 404 y no hace nada. -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
 <script src="./_runtime/react.js"></script>
 <script src="./_runtime/react-dom.js"></script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -82,7 +187,7 @@ section[id]{scroll-margin-top:12px}
 <section style="padding: 0 clamp(12px, 2vw, 24px)">
 <div style="max-width: 1232px; margin: 0 auto; background: #4b55d2; color: #ffffff; border-radius: 32px; padding: clamp(40px, 6vw, 72px) clamp(24px, 5vw, 64px); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 48px; overflow: hidden">
 <div style="flex: 1 1 460px; min-width: 0; max-width: 720px; container-type: inline-size; display: flex; flex-direction: column; gap: 26px">
-<div style="align-self: flex-start; padding: 6px 14px; border-radius: 9999px; background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.3); font-size: 13px; font-weight: 700">Turnos online para tu negocio</div>
+<div style="align-self: flex-start; padding: 6px 14px; border-radius: 9999px; background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.3); font-size: 13px; font-weight: 700">Sistema de turnos online con seña</div>
 <h1 style="margin: 0; font-size: clamp(min(40px, 10.5vw), 8.4cqi, 60px); line-height: 1.02; letter-spacing: -0.045em; font-weight: 800; text-wrap: balance"><span style="display: block">Menos clientes que&nbsp;faltan.</span> <span style="display: block">Menos horarios&nbsp;vacíos.</span></h1>
 <p style="margin: 0; max-width: 580px; font-size: 19px; line-height: 1.55; color: #e4e6fb">Tus clientes reservan desde un enlace, sin crear cuenta. Vos pedís seña, ves quién confirmó y no perdés los horarios que se liberan.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">

@@ -16,3 +16,5 @@ Es el de Tally `kbYrK1` (https://tally.so/r/kbYrK1), embebido en la sección «S
 ## Si cambia el dominio
 
 Las etiquetas Open Graph usan `https://reservita-landing.vercel.app`. WhatsApp e Instagram exigen URLs absolutas, así que hay que reemplazar ese dominio en el `<head>` de `index.html`.
+
+También hay que cambiar el dominio en la etiqueta `canonical` y en el JSON-LD (los dos en el `<head>` de `index.html`), en `robots.txt` y en `sitemap.xml`.
